@@ -57,7 +57,7 @@ Click on any specific portal or application below to read details on **how it wo
 ### 📥 1. Installation
 Clone the repository and install all workspaces dependencies from the root directory:
 ```bash
-git clone https://github.com/your-repo/trekpal.git
+git clone https://github.com/AliTajikPrjacc/TrekPal.git
 cd trekpal
 npm install
 ```
@@ -152,3 +152,7 @@ For in-depth analysis and dependency maps:
 "# TrekPal" 
 "# TrekPal" 
 "# TrekPal" 
+
+
+## Team / credits
+TrekPal is a team project built by **Hashim and Ali** (Ali Usman Tajik). It is not a solo project; specific module ownership will be detailed here by the team.
