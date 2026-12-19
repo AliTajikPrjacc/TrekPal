@@ -1,5 +1,7 @@
 # TrekPal — Travel Management Ecosystem
 
+[![CI](https://github.com/AliTajikPrjacc/TrekPal/actions/workflows/ci.yml/badge.svg)](https://github.com/AliTajikPrjacc/TrekPal/actions/workflows/ci.yml)
+
 A team-built travel logistics, bidding and booking platform connecting travellers, travel agencies, hotel managers, vehicle providers and platform administrators in one real-time system.
 
 **At a glance**
@@ -9,7 +11,6 @@ A team-built travel logistics, bidding and booking platform connecting traveller
 - **Frontend:** React + Vite + TypeScript + Tailwind; Redux Toolkit / React Query; hotel portal modernised to React 19 + Zustand
 - **Team project** built by **Hashim and Ali** (Ali Usman Tajik) — not a solo project
 
----
 ---
 
 ## 🏗️ Ecosystem Architecture
@@ -66,7 +67,7 @@ Click on any specific portal or application below to read details on **how it wo
 Clone the repository and install all workspaces dependencies from the root directory:
 ```bash
 git clone https://github.com/AliTajikPrjacc/TrekPal.git
-cd trekpal
+cd TrekPal
 npm install
 ```
 *This command runs workspaces sync and installs dependencies for the backend and all four web portals.*
