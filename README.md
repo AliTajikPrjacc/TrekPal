@@ -1,7 +1,15 @@
-# 🌍 TrekPal Ecosystem Monorepo
+# TrekPal — Travel Management Ecosystem
 
-Welcome to the **TrekPal Travel Management Ecosystem**. TrekPal is an all-in-one travel logistics, bidding, and booking platform that integrates travelers, travel agencies, hotel managers, vehicle providers, and platform administrators into a unified, real-time ecosystem.
+A team-built travel logistics, bidding and booking platform connecting travellers, travel agencies, hotel managers, vehicle providers and platform administrators in one real-time system.
 
+**At a glance**
+- **6 components:** 4 React/TypeScript web portals (admin, agency, hotel, vehicle), a Flutter traveller app, and an Express/TypeScript API gateway
+- **Backend:** Node.js, Express, Prisma ORM, PostgreSQL (Supabase), Socket.io real-time bidding/chat, JWT auth with role guards, Zod validation
+- **Data model:** 20-model Prisma schema (users, agencies, hotels, rooms, vehicles, trip requests, bids, bookings, reviews, messages…)
+- **Frontend:** React + Vite + TypeScript + Tailwind; Redux Toolkit / React Query; hotel portal modernised to React 19 + Zustand
+- **Team project** built by **Hashim and Ali** (Ali Usman Tajik) — not a solo project
+
+---
 ---
 
 ## 🏗️ Ecosystem Architecture
@@ -145,14 +153,12 @@ TrekPal uses Prisma ORM to interact with the database. You can manage setup usin
 
 ---
 
-## 🗺️ System Visualization & Graphs
-For in-depth analysis and dependency maps:
-1. Open `graphify-out/dashboard.html` in any web browser.
-2. Explore the interactive **Global Ecosystem Graph** mapping routes, real-time websockets events, and Prisma schema links across the codebases.
-"# TrekPal" 
-"# TrekPal" 
-"# TrekPal" 
 
 
 ## Team / credits
 TrekPal is a team project built by **Hashim and Ali** (Ali Usman Tajik). It is not a solo project; specific module ownership will be detailed here by the team.
+
+---
+
+**Author:** Ali Usman Tajik — software engineer (full-stack, AI/ML, DevSecOps), Mardan, Pakistan.  
+**Contact:** aliktajik@gmail.com · [LinkedIn](https://www.linkedin.com/in/ali-tajik-b6a3ba3aa) · [GitHub](https://github.com/AliTajikPrjacc)
