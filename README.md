@@ -9,7 +9,7 @@ A team-built travel logistics, bidding and booking platform connecting traveller
 - **Backend:** Node.js, Express, Prisma ORM, PostgreSQL (Supabase), Socket.io real-time bidding/chat, JWT auth with role guards, Zod validation
 - **Data model:** 20-model Prisma schema (users, agencies, hotels, rooms, vehicles, trip requests, bids, bookings, reviews, messages…)
 - **Frontend:** React + Vite + TypeScript + Tailwind; Redux Toolkit / React Query; hotel portal modernised to React 19 + Zustand
-- **Team project** built by **Hashim and Ali** (Ali Usman Tajik) — not a solo project
+- **Team project** built by **Ali Usman Tajik and Hashim**
 
 ---
 
@@ -157,7 +157,7 @@ TrekPal uses Prisma ORM to interact with the database. You can manage setup usin
 
 
 ## Team / credits
-TrekPal is a team project built by **Hashim and Ali** (Ali Usman Tajik). It is not a solo project; specific module ownership will be detailed here by the team.
+TrekPal is a team project built by **Ali Usman Tajik and Hashim**. Specific module ownership will be detailed here by the team.
 
 ---
 
