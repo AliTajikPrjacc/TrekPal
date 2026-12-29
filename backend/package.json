@@ -23,7 +23,8 @@
     "provision:frontend-auth": "tsx scripts/provision-frontend-auth.ts",
     "lint": "eslint src --ext .ts",
     "lint:fix": "eslint src --ext .ts --fix",
-    "type-check": "tsc --noEmit"
+    "type-check": "tsc --noEmit",
+    "test": "tsx --test tests/*.test.ts"
   },
   "keywords": [
     "travel",

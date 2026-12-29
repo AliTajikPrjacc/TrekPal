@@ -156,6 +156,14 @@ TrekPal uses Prisma ORM to interact with the database. You can manage setup usin
 
 
 
+### Backend tests
+Offline unit tests for backend utilities (no database or network needed):
+
+```bash
+cd backend
+npm test
+```
+
 ## Team / credits
 TrekPal is a team project built by **Ali Usman Tajik and Hashim**. Specific module ownership will be detailed here by the team.
 
